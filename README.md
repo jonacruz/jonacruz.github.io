@@ -12,9 +12,10 @@ apps/edoctronics/           Detalle de Edoctronics
 apps/letreo/                Detalle de Letreo
 apps/lunapos/               Detalle de LunaPOS
 apps/petscarnet/            Detalle de PetsCarnet (Próximamente)
+apps/selvagol/              Detalle de Selvagol (Próximamente)
 privacy/index.html          Índice de políticas
 privacy/<app>/              Política de privacidad de cada app
-support/index.html          Soporte y FAQ (anclas #edoctronics, #letreo, #lunapos, #petscarnet)
+support/index.html          Soporte y FAQ (anclas #edoctronics, #letreo, #lunapos, #petscarnet, #selvagol)
 404.html                    Página de error
 assets/css/styles.css       Estilos y tokens de color
 assets/js/main.js           Idioma, menú móvil y año
@@ -32,6 +33,7 @@ Reemplaza `jonacruz` por tu usuario de GitHub.
 | Letreo      | `https://jonacruz.github.io/privacy/letreo/`      | `https://jonacruz.github.io/support/#letreo`      |
 | LunaPOS     | `https://jonacruz.github.io/privacy/lunapos/`     | `https://jonacruz.github.io/support/#lunapos`     |
 | PetsCarnet  | `https://jonacruz.github.io/privacy/petscarnet/`  | `https://jonacruz.github.io/support/#petscarnet`  |
+| Selvagol    | `https://jonacruz.github.io/privacy/selvagol/`    | `https://jonacruz.github.io/support/#selvagol`    |
 
 Para forzar un idioma en un enlace agrega `?lang=en` o `?lang=es` (por ejemplo, para la ficha en inglés del App Store). Sin el parámetro, el sitio usa el idioma que eligió el visitante o, la primera vez, el idioma del navegador.
 
@@ -101,6 +103,7 @@ Las políticas se redactaron con lo que se sabe de cada app:
 - **Letreo**: Firebase (análisis y diagnóstico), AdMob y compras con StoreKit.
 - **LunaPOS**: datos del negocio, cámara con VisionKit y Firebase.
 - **PetsCarnet**: sin cuenta, anuncios ni analítica; datos solo en el iPhone, notificaciones locales, selector de fotos y respaldo exportable.
+- **Selvagol**: sin cuenta, anuncios, analítica ni conexión; avance y monedas solo en el dispositivo.
 
 Comprueba que coincidan con las etiquetas de privacidad que declaraste en App Store Connect (sección *App Privacy*). Si alguna app usa otro SDK o recopila otro dato, agrégalo en la sección "Información que se recopila" y en "Servicios de terceros". Este texto no sustituye asesoría legal.
 
